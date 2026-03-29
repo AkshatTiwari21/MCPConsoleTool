@@ -1,0 +1,50 @@
+[
+  {
+    "Name": "Tesla Model 3",
+    "Location": "California, USA",
+    "Details": "Electric sedan with advanced autopilot features",
+    "Image": "https://example.com/tesla-model-3.jpg",
+    "Price": 43000,
+    "Mileage": 272,
+    "Engine": "Electric Motor",
+    "Horsepower": 272,
+    "Torque": 413,
+    "ZeroToSixty": 5.8,
+    "TopSpeed": 130,
+    "Year": 2024,
+    "Transmission": "Single Speed",
+    "FuelEfficiency": 8.8
+  },
+  {
+    "Name": "Ford Mustang",
+    "Location": "Michigan, USA",
+    "Details": "Classic American muscle car with powerful V8 engine",
+    "Image": "https://example.com/ford-mustang.jpg",
+    "Price": 45000,
+    "Mileage": 450,
+    "Engine": "5.0L V8",
+    "Horsepower": 480,
+    "Torque": 420,
+    "ZeroToSixty": 4.0,
+    "TopSpeed": 145,
+    "Year": 2024,
+    "Transmission": "10-Speed Automatic",
+    "FuelEfficiency": 22.5
+  },
+  {
+    "Name": "BMW M5",
+    "Location": "Munich, Germany",
+    "Details": "Luxury performance sedan with advanced technology",
+    "Image": "https://example.com/bmw-m5.jpg",
+    "Price": 105000,
+    "Mileage": 500,
+    "Engine": "4.4L Twin-Turbo V8",
+    "Horsepower": 625,
+    "Torque": 553,
+    "ZeroToSixty": 3.0,
+    "TopSpeed": 155,
+    "Year": 2024,
+    "Transmission": "8-Speed Automatic",
+    "FuelEfficiency": 20.0
+  }
+]
